@@ -1,0 +1,8 @@
+{
+    "name": "bookie",
+    "private": true,
+    "scripts": {
+        "build": "php bin/console asset-map:compile",
+        "watch": "php bin/console asset-map:watch"
+    }
+}
